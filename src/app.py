@@ -99,7 +99,7 @@ activities = {
         "max_participants": 16,
         "participants": []
     },
-    "Chess Strategy Club": {
+       "Chess Strategy Club": {
         "description": "Study advanced chess tactics and compete in friendly tournaments",
         "schedule": "Thursdays, 3:30 PM - 4:30 PM",
         "max_participants": 14,
